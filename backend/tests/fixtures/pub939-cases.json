@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Age 65 general rule",
+    "birthDate": "1960-06-15",
+    "retireDate": "2025-06-15",
+    "expectedAgeUsed": 65,
+    "employeeContributions": 100000,
+    "expectedMultipleMonths": 155.3,
+    "expectedMonthlyExclusion": 643.62
+  },
+  {
+    "name": "Age 70 general rule",
+    "birthDate": "1955-01-01",
+    "retireDate": "2025-01-01",
+    "expectedAgeUsed": 70,
+    "employeeContributions": 60000,
+    "expectedMultipleMonths": 133.3,
+    "expectedMonthlyExclusion": 450.34
+  }
+]
